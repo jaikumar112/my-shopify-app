@@ -1,0 +1,12 @@
+{
+  "dev": {
+    "command": "npm run dev",
+    "port": 3000
+  },
+  "build": {
+    "command": "npm run build",
+    "cwd": "./"
+  },
+  "include": ["remix.env.d.ts", "**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules"]
+}
